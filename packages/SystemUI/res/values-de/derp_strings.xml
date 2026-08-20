@@ -1,0 +1,120 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     SPDX-FileCopyrightText: DerpFest AOSP
+     SPDX-License-Identifier: Apache-2.0
+-->
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+
+    <!-- Auto reboot Suggestion/Reminder -->
+    <string name="notification_channel_reboot_suggestion">Neustart-Empfehlung</string>
+    <string name="notification_channel_reboot_suggestion_description">Benachrichtigungen für Neustart-Empfehlung</string>
+    <string name="reboot_suggestion_title">Neustart-Erinnerung</string>
+    <string name="reboot_suggestion_description">Ihr Gerät war über eine Woche lang ununterbrochen eingeschaltet. Ein Neustart wird empfohlen.</string>
+    <string name="reboot_suggestion_now">Neustart</string>
+
+    <!-- Name of the nfc status bar icon. -->
+    <string name="status_bar_nfc">NFC</string>
+
+    <!-- QuickSettings: InternetDialog: Summary for how many devices are connected to the hotspot [CHAR LIMIT=NONE] -->
+    <plurals name="quick_settings_internet_hotspot_summary_num_devices">
+        <item quantity="one">%d Gerät verbunden</item>
+        <item quantity="other">%d Geräte verbunden</item>
+    </plurals>
+
+    <!-- Face unlock -->
+    <string name="face_unlock_recognizing">Gesichtserkennung …</string>
+
+    <!-- Name of the roaming status bar icon. -->
+    <string name="status_bar_roaming">Roaming-Indikator</string>
+
+    <!-- Name of the HD calling status bar icon. -->
+    <string name="status_bar_hd_calling">HD-Anruf (VoLTE/VoNR)</string>
+
+    <!-- Name of the VoWiFi status bar icon. -->
+    <string name="status_bar_vowifi">WLAN-Anruf (VoWiFi)</string>
+
+    <!-- WiFi standard numbering on statusbar -->
+    <string name="status_bar_wifi_standard">WLAN-Standardnummer</string>
+
+    <!-- Heads up snooze toast -->
+    <string name="heads_up_snooze_message_one_minute"><xliff:g id="string">%s</xliff:g> - Benachrichtigungen werden für 1 Minute unterdrückt.</string>
+    <string name="heads_up_snooze_message"><xliff:g id="string">%1$s</xliff:g> - Benachrichtigungen werden für <xliff:g id="number">%2$d</xliff:g> Minuten unterdrückt.</string>
+
+    <!-- CPUInfo tile -->
+    <string name="quick_settings_cpuinfo_label">CPU-Info</string>
+
+    <!-- Compass QS Tile -->
+    <string name="quick_settings_compass_label">Kompass</string>
+    <string name="quick_settings_compass_value"><xliff:g id="degrees">%1$.0f</xliff:g>\u00b0<xliff:g id="direction">%2$s</xliff:g></string>
+    <string name="quick_settings_compass_init">Initialisiere\u2026</string>
+    <string name="quick_settings_compass_N">N</string>
+    <string name="quick_settings_compass_NE">NO</string>
+    <string name="quick_settings_compass_E">O</string>
+    <string name="quick_settings_compass_SE">SO</string>
+    <string name="quick_settings_compass_S">S</string>
+    <string name="quick_settings_compass_SW">SW</string>
+    <string name="quick_settings_compass_W">W</string>
+    <string name="quick_settings_compass_NW">NW</string>
+
+    <!-- DataSwitch Tile -->
+    <string name="qs_data_switch_label">Datenkarte wechseln</string>
+
+    <!-- Screenshot Tile -->
+    <string name="screenshot_long_press">Gedrückt halten - ausgewählter Bereich</string>
+
+    <!-- Language toggle tile -->
+    <string name="quick_settings_locale_label">Sprache</string>
+    <string name="quick_settings_locale_more_locales_toast">Bitte zunächst mehr als eine Sprache hinzufügen</string>
+
+    <!-- Sound QS Tile -->
+    <string name="quick_settings_sound_label">Ton</string>
+    <string name="quick_settings_sound_ring">Klingeln</string>
+    <string name="quick_settings_sound_vibrate">Vibrieren</string>
+    <string name="quick_settings_sound_mute">Stummschalten</string>
+
+    <!-- Privacy Indicator -->
+    <string name="mic_camera_privacy_indicator_title">Mikrofon- und Kamera-Datenschutzindikator</string>
+    <string name="location_privacy_indicator_title">Standort-Datenschutzindikator</string>
+    <string name="projection_privacy_indicator_title">Medienprojektion-Datenschutzindikator</string>
+
+    <!-- Preferred network tile -->
+    <string name="quick_settings_preferred_network_label">Bevorzugtes Netzwerk</string>
+    <string name="quick_settings_preferred_network_unsupported">Nicht unterstützt</string>
+
+    <!-- Music tile -->
+    <string name="quick_settings_music_label">Musik</string>
+    <string name="quick_settings_music_play">Abspielen</string>
+    <string name="quick_settings_music_pause">Pause</string>
+    <string name="quick_settings_music_loading">Laden...</string>
+    <string name="quick_settings_music_no_player">Kein Abspielprogramm verbunden</string>
+    <string name="quick_settings_music_last_played">Zuletzt gespielt: %1$s</string>
+
+    <!-- USB function dialog - copied from Settings -->
+    <string name="usb_use_charging_only">Nur laden (keine Datenübertragung)</string>
+    <string name="usb_use_file_transfers">Dateiübertragung</string>
+    <string name="usb_use_photo_transfers">PTP (Fotoübertragung)</string>
+    <string name="usb_use_uvc_webcam">Webcam</string>
+    <string name="usb_use_tethering">USB-Tethering</string>
+    <string name="usb_use_MIDI">MIDI</string>
+    <string name="usb_use">USB verwenden für</string>
+
+    <!-- Name of the bluetooth battery level status bar setting. -->
+    <string name="status_bar_bluetooth_battery_level">Bluetooth-Akkustand</string>
+
+    <!-- Data disabled icon -->
+    <string name="data_disabled_icon_title">Symbol für deaktivierte Daten</string>
+
+    <!-- Data usage info in QS footer -->
+    <string name="usage_data">heute verbraucht</string>
+    <string name="usage_data_weekly">diese Woche verbraucht</string>
+    <string name="usage_data_default_suffix">Daten</string>
+    <string name="usage_wifi_default_suffix">WLAN</string>
+
+    <!-- Flashlight Strength -->
+    <string name="flashlight_strength_title">Taschenlampenstärke</string>
+    <string name="flashlight_strength_turn_off">Ausschalten</string>
+    <string name="flashlight_strength_turn_on">Einschalten</string>
+
+    <!-- 4G icon -->
+    <string name="show_fourg_icon_title">4G-Symbol</string>
+</resources>
