@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     Minimal real definitions backing the java-symbol declarations in
+     derp_symbols.xml that aapt2 requires but that weren't carried over
+     during the banana16 port. These DerpFest features (pocket mode,
+     boost framework, keybox spoofing helpers, etc.) are not implemented
+     in this tree, so everything here is a safe, inert default.
+-->
+<resources>
+
+    <array name="device_configs_override" />
+    <array name="global_device_configs_override" />
+
+    <bool name="config_pocketModeSupported">false</bool>
+    <bool name="config_pocketUseLightSensor">false</bool>
+    <bool name="config_supportsBoostFramework">false</bool>
+
+    <color name="bootleg_accent_gradient_end_color">#00000000</color>
+
+    <dimen name="config_pocketJudgeVendorSensorValue">0.0</dimen>
+
+    <item type="id" name="aerr_copy" />
+
+    <integer name="config_singleTapDelay">0</integer>
+
+    <string name="config_edge_cutout_overlay_package"></string>
+    <string name="config_pocketBridgeSysfsInpocket"></string>
+    <string name="config_pocketJudgeVendorProximitySensorName"></string>
+    <string name="config_pocketJudgeVendorSensorName"></string>
+    <string name="config_udfps_animation_customization_package"></string>
+    <string name="config_usbFunctionActivity"></string>
+    <string name="gesture_locked_warning">Unlock to use gestures</string>
+    <string name="notification_channel_poweroff_alarm">Power off alarm</string>
+    <string name="poweroff_alarm_body">Tap to dismiss the alarm</string>
+
+</resources>
